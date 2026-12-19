@@ -34,6 +34,14 @@ That does not make them useless. Points are lottery tickets that cost a few minu
 
 My rule for this column is simple: if a daily task takes under two minutes and costs nothing, I keep the streak. If it starts asking for deposits, paid mints or identity documents to protect points with no proven value, I walk away. Protecting imaginary money with real money is the oldest trap in this space.
 
+## A worked example from AirdropBuzz itself
+
+BUZZ Points are the cleanest test of my ledger, because AirdropBuzz publishes the rules instead of hinting at them. The guide (https://airdropbuzz.com/airdrop/airdropbuzz-airdrop-guide) says BUZZ is an internal account reward, not a transferable token and not a promised token allocation. The dashboard quotes 50 BUZZ = 1 USDT, but withdrawals exist only in full blocks of 500 BUZZ for 10 USDT, paid to a BSC/BEP20 USDT address after manual review.
+
+So run it through the four columns. A balance of 250 BUZZ shows a 5 USDT equivalent and can withdraw exactly nothing, so it sits in Points, not Paid. At 500 BUZZ it becomes Pending: a withdrawal request a human still has to approve. Only when 10 USDT lands in my wallet does it move to Paid. The earning side is just as explicit: 1 BUZZ per daily check-in, plus 7 BUZZ at each seven-day streak, so a perfect week is 14 BUZZ and check-ins alone need about 252 perfect days to reach the first block. That is slow, small and review-gated, and the guide says so in plain numbers. I still check in, because two minutes is two minutes, but my ledger records BUZZ as BUZZ until a withdrawal is approved.
+
+The same mapping works for the Creator Campaign itself (https://airdropbuzz.com/creator-campaign): 625 USDC across ten positions, up to five entries, one prize position per creator. An approved entry is Pending. A ranked entry is still Pending. It becomes Paid only when USDC is verified in my account. That is the whole system: AirdropBuzz gives me the published rate, the minimum block and the review step, and my ledger refuses to call any of it money before the last step clears.
+
 ## Column 4: Dead
 
 Every hunter needs a graveyard, and mine is well populated.
